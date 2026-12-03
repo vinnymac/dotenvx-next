@@ -6,3 +6,10 @@ allowBuilds:
   "@biomejs/biome": true
   esbuild: true
   sharp: true
+# Temporary: allow Next.js 16.5.0 (published 2026-12-02) and its sharp deps
+# before the 7-day cooldown elapses. Remove once the age window has passed.
+minimumReleaseAgeExclude:
+  - next
+  - "@next/*"
+  - "@img/*"
+  - sharp
