@@ -28,6 +28,7 @@ pnpm dev         # watch mode
 pnpm typecheck   # type-check without emitting
 pnpm lint        # lint with Biome
 pnpm test        # run tests with Vitest
+pnpm build && node e2e/run.mjs --next 16 --bundler turbopack   # e2e against a real Next.js app
 ```
 
 ## Submitting Changes
