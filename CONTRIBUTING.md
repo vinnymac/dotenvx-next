@@ -2,7 +2,11 @@
 
 ## Setup
 
+Toolchain versions (Node.js, pnpm) are pinned in `mise.toml`. Install
+[mise](https://mise.jdx.dev), then:
+
 ```sh
+mise install
 pnpm install
 ```
 
